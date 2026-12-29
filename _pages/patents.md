@@ -7,7 +7,13 @@ nav: true
 nav_order: 2
 ---
 
-My patent work covers the full path from entropy source to application: compact photonic entropy sources, conversion of raw bit streams into usable numeric formats, entropy-quality metrics and their distribution, acceleration of randomized workloads, and integration with cryptography and computing. Co-inventor across 8 families, with grants in Europe, the US, China and Japan.
+My patent work covers the full path from entropy source to application: compact photonic entropy sources, conversion of raw bit streams into usable numeric formats, entropy-quality metrics and their distribution, acceleration of randomized workloads, and integration with cryptography and computing. Inventor on 9 patent families, with grants in Europe, the US, China and Japan.
+
+## 2025
+
+[**Methods, devices, and systems for efficient multinomial distribution sampling**](https://patents.google.com/patent/WO2026167080A1/en)
+**JRM Saavedra**
+*PCT/EP2026/053015 · WO 2026/167080 A1*
 
 ## 2023
 

@@ -17,7 +17,7 @@
 
 Works on the randomness layer that cryptography and large-scale computing depend on, and on making it verifiable. Leads R&D across the entropy stack: photonic entropy sources and chips, FPGA and silicon implementations, PCIe/USB devices, drivers (Linux, Windows, FreeBSD) and SDKs. Recent public milestones: quside-curand, a cuRAND-style API that brings verifiable entropy to NVIDIA CUDA workflows (2026); a scalable VCSEL-based entropy source demonstrated with Coherent (2026); NIST SP 800-90B-compliant entropy sources (BSI AIS 20/31 evaluation in progress); integration with post-quantum cryptography. Leads a team of ~10 and sets technical direction across engineering (25–50 people).
 
-Also leads Quside's IP strategy (30+ patent families; co-inventor in 8 across US, EP, CN, JP) and competitive public funding (PI of EUR 7.5M+).
+Also leads Quside's IP strategy (30+ patent families; inventor on 9 across US, EP, CN, JP) and competitive public funding (PI of EUR 7.5M+).
 
 ## Education
 
@@ -42,17 +42,18 @@ Key publications:
 - Visible Optical Resonances in Electrically Doped DNA (ACS Photonics, 2019)
 - Intrinsic plasmon–phonon interactions in highly doped graphene (Nano Letters, 2017)
 
-### Patents (8 families as co-inventor)
+### Patents (9 families)
 
 Ordered by priority date; grants in Europe, the US, China and Japan:
-1. Method and apparatus for the acceleration of randomized workloads (2023) — WO 2025/093569 A1
-2. Methods, devices, and systems for entropy-related metrics (2023) — US 2025/0138785 A1
-3. Computer-implemented method for transforming a bit stream into a floating-point number (2022) — EP 4310666 A1; JP 2025-524683 A; WO 2024/017907 A1
-4. Computer-implemented method for finding an approximate QUBO solution (2021) — EP 4123480 A1
-5. Computer-implemented method for random number threshold comparison (2020) — EP 3859520 B1; JP 7486589 B2
-6. Computer-implemented method for obtaining a CDF from a signal (2020) — EP 3937005 B1
-7. Compact device for generating random numbers (2019) — EP 3731081 B1; CN 113826069 B
-8. Angle-insensitive multi-wavelength optical filters with hue control (2018) — US 10,928,569 B2
+1. Methods, devices, and systems for efficient multinomial distribution sampling (2025) — WO 2026/167080 A1
+2. Method and apparatus for the acceleration of randomized workloads (2023) — WO 2025/093569 A1
+3. Methods, devices, and systems for entropy-related metrics (2023) — US 2025/0138785 A1
+4. Computer-implemented method for transforming a bit stream into a floating-point number (2022) — EP 4310666 A1; JP 2025-524683 A; WO 2024/017907 A1
+5. Computer-implemented method for finding an approximate QUBO solution (2021) — EP 4123480 A1
+6. Computer-implemented method for random number threshold comparison (2020) — EP 3859520 B1; JP 7486589 B2
+7. Computer-implemented method for obtaining a CDF from a signal (2020) — EP 3937005 B1
+8. Compact device for generating random numbers (2019) — EP 3731081 B1; CN 113826069 B
+9. Angle-insensitive multi-wavelength optical filters with hue control (2018) — US 10,928,569 B2
 
 ### Competitive Funding
 

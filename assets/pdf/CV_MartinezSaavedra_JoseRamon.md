@@ -1,6 +1,6 @@
 ---
 pagetitle: "CV — José Ramón Martínez Saavedra"
-geometry: margin=2.2cm
+geometry: margin=2cm
 fontsize: 11pt
 header-includes:
   - \usepackage{enumitem}
@@ -24,7 +24,7 @@ Email: jrmsaavedra@gmail.com | [GitHub](https://github.com/joseramasa) | [Linked
 - Brought verifiable entropy to GPU computing with *quside-curand*, a cuRAND-style API for NVIDIA CUDA workflows (2026)
 - Certification and security integration: NIST SP 800-90B-compliant entropy sources; BSI AIS 20/31 evaluation in progress; integration with post-quantum cryptography
 - Industrial partnerships, e.g. scalable VCSEL-based entropy source demonstrated with Coherent (2026)
-- IP strategy: 30+ patent families under management; co-inventor in 8 (US, EP, CN, JP)
+- IP strategy: 30+ patent families under management; inventor on 9 (US, EP, CN, JP)
 - PI of €7.5M+ in competitive R&D funding: RPU (Horizon Europe EIC), PICNET (CDTI), GUARDIANE-Q (CDTI Misiones) and QUARTERNEXT (Digital Europe)
 
 ---
@@ -110,10 +110,13 @@ Email: jrmsaavedra@gmail.com | [GitHub](https://github.com/joseramasa) | [Linked
 
 ---
 
+\newpage
+
 ## Patents
 
-Patent families, ordered by priority date. Co-inventor in all listed families.
+Patent families, ordered by priority date. Sole inventor on one family and co-inventor on eight.
 
+- **Methods, devices, and systems for efficient multinomial distribution sampling** (2025). JRM Saavedra. *WO 2026/167080 A1*.
 - **Method and apparatus for the acceleration of randomized workloads** (2023). C Abellán Sánchez, JRM Saavedra, I Perez Rojo. *WO 2025/093569 A1*.
 - **Methods, devices, and systems for the gathering, processing, and distribution of entropy-related metrics** (2023). C Abellán Sánchez, MR Casas, F de la Iglesia Medina, JRM Saavedra. *US 2025/0138785 A1*.
 - **Computer-implemented method for transforming a bit stream into a floating-point number** (2022). JRM Saavedra, C Abellán Sánchez. *EP 4310666 A1; WO 2024/017907 A1*.
